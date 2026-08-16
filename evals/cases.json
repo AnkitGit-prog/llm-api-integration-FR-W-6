@@ -1,0 +1,34 @@
+[
+  {
+    "input": "I was charged twice this month for my subscription.",
+    "expectedCategory": "billing"
+  },
+  {
+    "input": "It would be great if I could export this to CSV.",
+    "expectedCategory": "feature"
+  },
+  {
+    "input": "The app crashes every time I click the settings icon.",
+    "expectedCategory": "bug"
+  },
+  {
+    "input": "Hello, is anyone there?",
+    "expectedCategory": "other"
+  },
+  {
+    "input": "My invoice is showing the wrong address, can you fix it?",
+    "expectedCategory": "billing"
+  },
+  {
+    "input": "I found a typo on your homepage, you spelled 'Welcome' as 'Welocme'.",
+    "expectedCategory": "bug"
+  },
+  {
+    "input": "Do you offer a dark mode?",
+    "expectedCategory": "feature"
+  },
+  {
+    "input": "I want to apply for the software engineer job listed on your site.",
+    "expectedCategory": "other"
+  }
+]
